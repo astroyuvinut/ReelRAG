@@ -122,7 +122,9 @@ async def stream_answer(question, session_id):
 
     try:
         async for chunk in llm.astream(msgs):
-            tok = chunk.content
+            # newer langchain-google-genai sends content as a list of parts,
+            # .text flattens it back to a plain string either way
+            tok = chunk.text
             if tok:
                 full += tok
                 yield tok
