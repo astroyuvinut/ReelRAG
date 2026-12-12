@@ -25,7 +25,7 @@ services:
     staticPublishPath: ./frontend/dist
     envVars:
       - key: VITE_API_BASE
-        value: https://frederick-las-cardiovascular-controllers.trycloudflare.com
+        value: https://dallas-img-marshall-edited.trycloudflare.com
     routes:
       - type: rewrite
         source: /*
